@@ -9,5 +9,6 @@ dependencies = [
     "scikit-image",
     "jupyter",
     "pillow",
-    "pooch"
+    "pooch",
+    "opencv-python>=5.1.0.95",
 ]
